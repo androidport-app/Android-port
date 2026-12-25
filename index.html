@@ -27,7 +27,7 @@ document.getElementById('dl').addEventListener('click', async function () {
     var url = URL.createObjectURL(new Blob([bytes],
       {type: 'application/vnd.android.package-archive'}));
     var a = document.createElement('a');
-    a.href = url; a.download = 'Android-Port-v4.4.apk';
+    a.href = url; a.download = 'Android-Port-v4.5.apk';
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
     btn.textContent = '⬇ Download Android Port APK';
