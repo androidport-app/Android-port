@@ -8,7 +8,7 @@ button{display:block;width:100%;margin:18px 0;padding:16px;border:0;border-radiu
 button:disabled{opacity:.6}
 p{color:#cbd5e1;line-height:1.5}.small{font-size:13px;color:#94a3b8}</style></head>
 <body><div class="card"><h1>🎮 Android Port</h1>
-<p>PC games ported for Android.<br>Latest version: <b>v4.9</b></p>
+<p>PC games ported for Android.<br>Latest version: <b>v5.0</b></p>
 <button id="dl">⬇ Download Android Port APK</button>
 <p class="small" id="msg">Free download 6 connections · Premium 12 connections.<br>
 After downloading, open the APK and tap Install. If Android asks, allow installs from your browser/files app once.<br>
@@ -27,7 +27,7 @@ document.getElementById('dl').addEventListener('click', async function () {
     var url = URL.createObjectURL(new Blob([bytes],
       {type: 'application/vnd.android.package-archive'}));
     var a = document.createElement('a');
-    a.href = url; a.download = 'Android-Port-v4.9.apk';
+    a.href = url; a.download = 'Android-Port-v5.0.apk';
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(url); }, 4000);
     btn.textContent = '⬇ Download Android Port APK';
